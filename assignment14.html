@@ -1,0 +1,96 @@
+assignment14.html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nested and Responsive Tables</title>
+
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: lightblue;
+        }
+
+        .container {
+            overflow-x: auto;
+        }
+    </style>
+
+</head>
+<body>
+
+    <h1>Student Information</h1>
+
+    <div class="container">
+
+        <table>
+
+            <tr>
+                <th>Roll No.</th>
+                <th>Name</th>
+                <th>Course Details</th>
+            </tr>
+
+            <tr>
+                <td>101</td>
+                <td>Rahul</td>
+
+                <td>
+                    <table>
+                        <tr>
+                            <th>Subject</th>
+                            <th>Marks</th>
+                        </tr>
+
+                        <tr>
+                            <td>Maths</td>
+                            <td>85</td>
+                        </tr>
+
+                        <tr>
+                            <td>Physics</td>
+                            <td>90</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+
+            <tr>
+                <td>102</td>
+                <td>Aman</td>
+
+                <td>
+                    <table>
+                        <tr>
+                            <th>Subject</th>
+                            <th>Marks</th>
+                        </tr>
+
+                        <tr>
+                            <td>Maths</td>
+                            <td>80</td>
+                        </tr>
+
+                        <tr>
+                            <td>Physics</td>
+                            <td>88</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</body>
+</html>

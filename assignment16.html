@@ -1,0 +1,52 @@
+assignment16.html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Select and Textarea</title>
+</head>
+<body>
+
+    <h1>Student Feedback Form</h1>
+
+    <form>
+
+        <label for="course">Select Course:</label>
+
+        <select id="course" name="course">
+
+            <option value="">Choose Course</option>
+            <option value="btech">B.Tech</option>
+            <option value="bca">BCA</option>
+            <option value="bba">BBA</option>
+            <option value="mba">MBA</option>
+
+        </select>
+
+        <br><br>
+
+        <label for="feedback">Your Feedback:</label>
+
+        <br>
+
+        <textarea id="feedback"
+                  name="feedback"
+                  rows="5"
+                  cols="40"
+                  placeholder="Enter your feedback here">
+        </textarea>
+
+        <br><br>
+
+        <button type="submit">Submit</button>
+
+        <button type="reset">Reset</button>
+
+        <button type="button"
+                onclick="alert('Hello Student!')">
+            Click Me
+        </button>
+
+    </form>
+
+</body>
+</html>
